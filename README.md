@@ -1,7 +1,7 @@
 # Hey, I'm Aniruddh 👋
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&width=520&height=40&lines=C%2B%2B+%7C+Python+%7C+Java+%7C+Go;Building+a+RAG+engine+from+scratch;Always+learning+how+things+work" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&width=520&height=40&lines=C%2B%2B+%7C+Python+%7C+Java+%7C+Go;Built+a+RAG+engine+from+scratch;Always+learning+how+things+work" alt="Typing animation" />
 </p>
 
 Computer science grad from Pune, India. I like understanding how things work by building them from scratch.
@@ -14,7 +14,7 @@ Computer science grad from Pune, India. I like understanding how things work by 
 
 ## A bit about me
 
-- 🔭 Currently building a RAG search engine from scratch, with BM25, vector indexes and hybrid retrieval
+- 🔭 Built [Cairn](https://github.com/ThePunisher30/cairn), a RAG engine from scratch (BM25, HNSW, hybrid retrieval, an agent loop), then measured it against LlamaIndex and FAISS; the write-up is in the repo
 - 🌱 Learning more about retrieval systems, ANN search and distributed systems
 - 🛠️ I'd rather rebuild the thing than treat it as a black box
 - 🤖 Robotics at heart: I was a coding and mechanical member of SRM Team Robocon
