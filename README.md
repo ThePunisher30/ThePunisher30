@@ -14,7 +14,7 @@ Computer science grad from Pune, India. I like understanding how things work by 
 
 ## A bit about me
 
-- 🔭 Built [Cairn](https://github.com/ThePunisher30/cairn), a RAG engine from scratch (BM25, HNSW, hybrid retrieval, an agent loop), then measured it against LlamaIndex and FAISS; the write-up is in the repo
+- 🔭 Built [Cairn](https://github.com/ThePunisher30/cairn), a RAG engine from scratch (BM25, HNSW, hybrid retrieval, an agent loop), then measured against LlamaIndex and FAISS
 - 🌱 Learning more about retrieval systems, ANN search and distributed systems
 - 🛠️ I'd rather rebuild the thing than treat it as a black box
 - 🤖 Robotics at heart: I was a coding and mechanical member of SRM Team Robocon
